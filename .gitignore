@@ -1,0 +1,32 @@
+# ---------- 构建产物 ----------
+target/
+*.class
+out/
+*.jar
+
+# 例外：保留 tools 内工具链自带的 jar
+!tools/**/*.jar
+
+# ---------- IDE ----------
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# ---------- 运行日志与临时文件 ----------
+logs/
+tools/mysql-run.log
+tools/runtime-port.txt
+*.log
+
+# ---------- MySQL 运行期临时文件 ----------
+tools/mysql-data/*.pid
+tools/mysql-data/ibtmp1
+tools/mysql-data/#innodb_temp/
+tools/mysql-data/#innodb_redo/
+
+# ---------- 操作系统 ----------
+Thumbs.db
+.DS_Store
+desktop.ini
