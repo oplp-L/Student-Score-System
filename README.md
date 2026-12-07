@@ -131,3 +131,17 @@ mvn test        # 49 个 JUnit 用例：工具层 9 个 + 业务集成 40 个
 - 系统不写注册表，运行数据都在项目目录内（`tools/mysql-data` 为数据库数据目录，`logs/` 为操作日志）。
 - `tools/` 中的 JDK、MySQL、Maven 均为官方免安装压缩版，仅用于本项目的便捷运行；如果你只需要源码，可以忽略该目录。
 - 仓库内的学生 / 教师 / 成绩数据均为程序生成的虚构演示数据。
+
+## 许可证
+
+本项目源码采用 [MIT License](LICENSE) 许可，可自由使用、修改、分发，保留版权声明即可。
+
+`tools/` 目录内为第三方免安装工具链，**不属于本项目源码**，遵循各自的原始许可：
+
+| 组件 | 版本 | 许可证 |
+|------|------|--------|
+| Eclipse Temurin JDK（Adoptium） | 1.8.0_512 | GPLv2 + Classpath Exception |
+| MySQL Community Server | 8.0.44 | GPLv2 |
+| Apache Maven | 3.9.16 | Apache License 2.0 |
+
+如需在其他项目中复用这些工具，请遵守对应组件的许可条款。
